@@ -29,7 +29,7 @@
         <li>A method <span class="code">getCurPointIdx()</span> which returns the <span class="code">currentPointIdx</span></li>
         <li>A method <span class="code">getCurPoint()</span> which returns the point the bot is currently traversing to. The return type should be <span class="code">Pose2d</span></li>
         <li>A method <span class="code">getPathLength()</span> which returns the number of points in the path</li>
-        <li>A method <span class="code">atPoint()</span> which increments the <span class="code">currentPointIdx</span><ul>
+        <li>A method <span class="code">nextPoint()</span> which increments the <span class="code">currentPointIdx</span><ul>
             <li>Should only increment the current position in the path when the next index is less than the length of the list. <i>Use a ternary operator to implement this functionality.</i></li>
         </ul></li>
         <li>A method called <span class="code">isComplete()</span> which returns true or false based on whether the last point in the path has been reached.</li>
