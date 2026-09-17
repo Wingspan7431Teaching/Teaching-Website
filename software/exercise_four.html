@@ -19,16 +19,16 @@
     <p>In order to make the <span class="code">Scratchbot.sb_setRobotMovement</span> work, we need lambda expressions: <span class="code">() -> {}</span></p>
     <p>You don’t have to worry about what that is just yet, copy and paste the setup below into your code. Then, replace each “?” with either X or Y. Note that zero, one, or both of the controller values may need to be multiplied by -1.</p>
     <p><ul><span class="code">Scratchbot.sb_setRobotMovement( <br>
-    () -> {return Scratchbot.sb_getControllerLeft?()}, <br>
-    ()-> {return Scratchbot.sb_getControllerLeft?()} <br>
+    () -> {return (?)Scratchbot.sb_getControllerLeft?()}, <br>
+    ()-> {return (?)Scratchbot.sb_getControllerLeft?()} <br>
     );
     </span></ul></p>
     <p>Figure out what axis to use for each parameter. When you’re done, write brief comments to explain the code.</p>
     <details>
         <summary>HINT</summary>
         <p><ul><span class="code"> Scratchbot.sb_setRobotMovement( <br>
-        () -> {-Scratchbot.sb_getControllerLeft?()}, <br>
-        ()-> {-Scratchbot.sb_getControllerLeft?()} <br>
+        () -> {return <span style="color:red;">-</span>Scratchbot.sb_getControllerLeft?()}, <br>
+        ()-> {return <span style="color:red;">-</span>Scratchbot.sb_getControllerLeft?()} <br>
         ); 
 </span></ul></p>
     </details>
